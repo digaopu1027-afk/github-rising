@@ -1178,5 +1178,49 @@
   "720999514": {
     "id": 720999514,
     "full_name": "kunkundi/crossdesk"
+  },
+  "43723161": {
+    "id": 43723161,
+    "full_name": "helm/helm"
+  },
+  "75104123": {
+    "id": 75104123,
+    "full_name": "prettier/prettier"
+  },
+  "258469100": {
+    "id": 258469100,
+    "full_name": "fluxcd/flux2"
+  },
+  "1185590488": {
+    "id": 1185590488,
+    "full_name": "rohitg00/ai-engineering-from-scratch"
+  },
+  "507775": {
+    "id": 507775,
+    "full_name": "elastic/elasticsearch"
+  },
+  "1267145484": {
+    "id": 1267145484,
+    "full_name": "magnitudedev/magnitude"
+  },
+  "26337322": {
+    "id": 26337322,
+    "full_name": "rancher/rancher"
+  },
+  "50613991": {
+    "id": 50613991,
+    "full_name": "goharbor/harbor"
+  },
+  "67768325": {
+    "id": 67768325,
+    "full_name": "zeux/meshoptimizer"
+  },
+  "129717717": {
+    "id": 129717717,
+    "full_name": "grafana/loki"
+  },
+  "1181982220": {
+    "id": 1181982220,
+    "full_name": "jackwener/OpenCLI"
   }
 }
