@@ -1222,5 +1222,33 @@
   "1181982220": {
     "id": 1181982220,
     "full_name": "jackwener/OpenCLI"
+  },
+  "1164477708": {
+    "id": 1164477708,
+    "full_name": "mksglu/context-mode"
+  },
+  "1086419061": {
+    "id": 1086419061,
+    "full_name": "hindsightai/hindsight"
+  },
+  "1191052193": {
+    "id": 1191052193,
+    "full_name": "PurpleDoubleD/locally-uncensored"
+  },
+  "575321313": {
+    "id": 575321313,
+    "full_name": "langbot-app/LangBot"
+  },
+  "1179388779": {
+    "id": 1179388779,
+    "full_name": "ethanplusai/sellbird"
+  },
+  "887171538": {
+    "id": 887171538,
+    "full_name": "XiaomingX/ai-money-maker-handbook"
+  },
+  "1236183038": {
+    "id": 1236183038,
+    "full_name": "Asymptote-Labs/agent-beacon"
   }
 }
