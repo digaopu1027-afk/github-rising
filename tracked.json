@@ -1250,5 +1250,37 @@
   "1236183038": {
     "id": 1236183038,
     "full_name": "Asymptote-Labs/agent-beacon"
+  },
+  "1437814166": {
+    "id": 1437814166,
+    "full_name": "anefzaoui/misterdownloadmanager"
+  },
+  "1091890109": {
+    "id": 1091890109,
+    "full_name": "forcedotcom/sf-skills"
+  },
+  "1024554267": {
+    "id": 1024554267,
+    "full_name": "NousResearch/hermes-agent"
+  },
+  "1130564872": {
+    "id": 1130564872,
+    "full_name": "koala73/worldmonitor"
+  },
+  "505576546": {
+    "id": 505576546,
+    "full_name": "zed-industries/gpui"
+  },
+  "1256070689": {
+    "id": 1256070689,
+    "full_name": "MiniMax-AI/minimax-code"
+  },
+  "1405750733": {
+    "id": 1405750733,
+    "full_name": "laravel/rust"
+  },
+  "1405750645": {
+    "id": 1405750645,
+    "full_name": "laravel/rust-framework"
   }
 }
