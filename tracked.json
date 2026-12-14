@@ -1326,5 +1326,29 @@
   "799527113": {
     "id": 799527113,
     "full_name": "abhinavxd/libredesk"
+  },
+  "1481116531": {
+    "id": 1481116531,
+    "full_name": "wrong-nebula/sculta"
+  },
+  "1103643573": {
+    "id": 1103643573,
+    "full_name": "openai/skills"
+  },
+  "468576060": {
+    "id": 468576060,
+    "full_name": "openai/openai-cookbook"
+  },
+  "1403446451": {
+    "id": 1403446451,
+    "full_name": "horizon-rust/horizon"
+  },
+  "3351871": {
+    "id": 3351871,
+    "full_name": "qbittorrent/qBittorrent"
+  },
+  "111583593": {
+    "id": 111583593,
+    "full_name": "Genymobile/scrcpy"
   }
 }
