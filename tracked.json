@@ -1362,5 +1362,29 @@
   "1355349898": {
     "id": 1355349898,
     "full_name": "flectar/mail"
+  },
+  "1087192965": {
+    "id": 1087192965,
+    "full_name": "shanraisshan/claude-code-best-practice"
+  },
+  "1414867785": {
+    "id": 1414867785,
+    "full_name": "Zaneris/passenger"
+  },
+  "1033427112": {
+    "id": 1033427112,
+    "full_name": "jamwithai/production-agentic-rag-course"
+  },
+  "180687624": {
+    "id": 180687624,
+    "full_name": "aquasecurity/trivy"
+  },
+  "234231371": {
+    "id": 234231371,
+    "full_name": "gofiber/fiber"
+  },
+  "924058625": {
+    "id": 924058625,
+    "full_name": "vllm-project/vllm-ascend"
   }
 }
