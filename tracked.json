@@ -1386,5 +1386,21 @@
   "924058625": {
     "id": 924058625,
     "full_name": "vllm-project/vllm-ascend"
+  },
+  "1497050842": {
+    "id": 1497050842,
+    "full_name": "walidboulanouar/freefall"
+  },
+  "1415551131": {
+    "id": 1415551131,
+    "full_name": "Ray-lea/Argus"
+  },
+  "1151113612": {
+    "id": 1151113612,
+    "full_name": "google-gemini/gemini-skills"
+  },
+  "74627617": {
+    "id": 74627617,
+    "full_name": "commaai/openpilot"
   }
 }
