@@ -1422,5 +1422,33 @@
   "593782352": {
     "id": 593782352,
     "full_name": "NVIDIA/physicsnemo"
+  },
+  "1189671154": {
+    "id": 1189671154,
+    "full_name": "google/GNM"
+  },
+  "1231148626": {
+    "id": 1231148626,
+    "full_name": "antirez/ds4"
+  },
+  "1043885575": {
+    "id": 1043885575,
+    "full_name": "HiveForensics-AI/knolo-core"
+  },
+  "1017550802": {
+    "id": 1017550802,
+    "full_name": "0x4m4/hexstrike-ai"
+  },
+  "341208122": {
+    "id": 341208122,
+    "full_name": "seemoo-lab/openhaystack"
+  },
+  "455229168": {
+    "id": 455229168,
+    "full_name": "immich-app/immich"
+  },
+  "1198306812": {
+    "id": 1198306812,
+    "full_name": "HKUDS/Vibe-Trading"
   }
 }
