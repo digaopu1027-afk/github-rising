@@ -1578,5 +1578,29 @@
   "61137153": {
     "id": 61137153,
     "full_name": "evanw/esbuild"
+  },
+  "1025856648": {
+    "id": 1025856648,
+    "full_name": "wshobson/agents"
+  },
+  "1426842914": {
+    "id": 1426842914,
+    "full_name": "google-gemini/demolab"
+  },
+  "671269505": {
+    "id": 671269505,
+    "full_name": "BerriAI/litellm"
+  },
+  "1079560616": {
+    "id": 1079560616,
+    "full_name": "anthropics/sandbox-runtime"
+  },
+  "646426100": {
+    "id": 646426100,
+    "full_name": "pydantic/monty"
+  },
+  "920637800": {
+    "id": 920637800,
+    "full_name": "x119/OpenIHU"
   }
 }
