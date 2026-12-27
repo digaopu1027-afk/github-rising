@@ -1622,5 +1622,33 @@
   "1424291110": {
     "id": 1424291110,
     "full_name": "armanlife/arman-vpn-client"
+  },
+  "31102092": {
+    "id": 31102092,
+    "full_name": "google/or-tools"
+  },
+  "986421638": {
+    "id": 986421638,
+    "full_name": "anthropics/claude-code-action"
+  },
+  "1219087723": {
+    "id": 1219087723,
+    "full_name": "future-agi/future-agi"
+  },
+  "1210670063": {
+    "id": 1210670063,
+    "full_name": "sergebulaev/linkedin-skills"
+  },
+  "369288584": {
+    "id": 369288584,
+    "full_name": "RxinnotRstar/Rxinns-video-museum"
+  },
+  "765083837": {
+    "id": 765083837,
+    "full_name": "opendatalab/MinerU"
+  },
+  "1188718672": {
+    "id": 1188718672,
+    "full_name": "agegr/pi-web"
   }
 }
