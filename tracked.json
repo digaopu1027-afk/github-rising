@@ -1674,5 +1674,9 @@
   "471527576": {
     "id": 471527576,
     "full_name": "NVIDIA/warp"
+  },
+  "1147188851": {
+    "id": 1147188851,
+    "full_name": "thisnick/agent-wechat"
   }
 }
