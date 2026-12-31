@@ -1690,5 +1690,21 @@
   "730534580": {
     "id": 730534580,
     "full_name": "infiniflow/ragflow"
+  },
+  "1057664813": {
+    "id": 1057664813,
+    "full_name": "OpenBMB/VoxCPM"
+  },
+  "1135212071": {
+    "id": 1135212071,
+    "full_name": "coreyhaines31/marketingskills"
+  },
+  "1433985108": {
+    "id": 1433985108,
+    "full_name": "physicsdolphin/nv-uefi-unlocker"
+  },
+  "1435695423": {
+    "id": 1435695423,
+    "full_name": "anhao/ai-pose-gallery-zh"
   }
 }
