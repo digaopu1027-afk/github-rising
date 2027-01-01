@@ -1706,5 +1706,21 @@
   "1435695423": {
     "id": 1435695423,
     "full_name": "anhao/ai-pose-gallery-zh"
+  },
+  "275386910": {
+    "id": 275386910,
+    "full_name": "soxoj/maigret"
+  },
+  "732124850": {
+    "id": 732124850,
+    "full_name": "hatchet-dev/hatchet"
+  },
+  "979115477": {
+    "id": 979115477,
+    "full_name": "bytedance/deer-flow"
+  },
+  "749647889": {
+    "id": 749647889,
+    "full_name": "OpenBMB/MiniCPM-o"
   }
 }
