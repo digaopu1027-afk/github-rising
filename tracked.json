@@ -1722,5 +1722,29 @@
   "749647889": {
     "id": 749647889,
     "full_name": "OpenBMB/MiniCPM-o"
+  },
+  "1489890511": {
+    "id": 1489890511,
+    "full_name": "tiann/iDroid"
+  },
+  "1429553852": {
+    "id": 1429553852,
+    "full_name": "t8y2/motty"
+  },
+  "565629124": {
+    "id": 565629124,
+    "full_name": "google/osv-scanner"
+  },
+  "808045485": {
+    "id": 808045485,
+    "full_name": "LadybirdBrowser/ladybird"
+  },
+  "839428333": {
+    "id": 839428333,
+    "full_name": "huggingface/speech-to-speech"
+  },
+  "838695230": {
+    "id": 838695230,
+    "full_name": "DavidHDev/react-bits"
   }
 }
